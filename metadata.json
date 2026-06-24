@@ -1,0 +1,6 @@
+{
+  "name": "Professional Developer Portfolio",
+  "description": "A modern, highly polished personal portfolio website featuring dark/light mode, custom projects interactive filtering, experience timeline, and high-quality UI design.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
